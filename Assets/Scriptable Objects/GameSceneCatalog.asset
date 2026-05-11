@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 536a8284eb5c1634cae8771983b88f7a, type: 3}
+  m_Name: GameSceneCatalog
+  m_EditorClassIdentifier: 
+  BootstrapSceneName: 
+  MainMenuSceneName: 01_MainMenu
+  LobbySceneName: 02_Lobby
+  OnlineLobbyScene: 02_OnlineLobby
+  MapRegistry: {fileID: 11400000, guid: 09d9b9f487ab31343aef2cb768738f03, type: 2}
+  CharacterRegistry: {fileID: 11400000, guid: a9c8e7d6b5a40312fedcba9876543210, type: 2}
+  RaceSceneName: 03_Race

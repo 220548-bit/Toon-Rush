@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="700" viewBox="0 0 1280 700">
+  <defs>
+    <style>
+      .title { font: 700 26px 'Segoe UI', Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 500 15px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+      .lbl { font: 670 14px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+      .sub { font: 400 12px 'Segoe UI', Arial, sans-serif; fill: #64748b; }
+      .a { stroke: #0f172a; stroke-width: 2.2; fill: none; marker-end: url(#mk); }
+    </style>
+    <marker id="mk" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <!-- Warm playful background -->
+  <rect width="1280" height="700" fill="#fffbeb"/>
+
+  <text x="640" y="44" text-anchor="middle" class="title">Toon Rush — System Architecture (Player / PC / Unity)</text>
+  <text x="640" y="70" text-anchor="middle" class="subtitle">Shows how player input reaches the Unity app and how the engine drives what appears on screen</text>
+
+  <!-- Player -->
+  <g transform="translate(52, 255)">
+    <circle cx="44" cy="32" r="24" fill="#fde047" stroke="#ca8a04" stroke-width="3"/>
+    <ellipse cx="44" cy="88" rx="38" ry="44" fill="#fde047" stroke="#ca8a04" stroke-width="3"/>
+    <text x="44" y="158" text-anchor="middle" class="lbl">Player</text>
+  </g>
+
+  <path class="a" d="M 146 344 L 198 344"/>
+
+  <!-- Windows PC hub -->
+  <rect x="198" y="294" width="176" height="100" rx="18" fill="#fca5a5" stroke="#dc2626" stroke-width="3"/>
+  <text x="286" y="328" text-anchor="middle" class="lbl">Gaming PC</text>
+  <text x="286" y="348" text-anchor="middle" class="sub">Windows x64</text>
+  <text x="286" y="368" text-anchor="middle" class="sub">Unity URP build</text>
+
+  <!-- Fork to IO column -->
+  <path class="a" d="M 374 320 C 420 260, 420 218, 448 218"/>
+  <path class="a" d="M 374 368 C 420 420, 420 498, 448 498"/>
+
+  <!-- Mint IO column -->
+  <rect x="448" y="158" width="228" height="430" rx="20" fill="#bbf7d0" stroke="#16a34a" stroke-width="2.5"/>
+
+  <rect x="470" y="182" width="184" height="88" rx="16" fill="#fda4af" stroke="#be123c" stroke-width="2.8"/>
+  <text x="562" y="214" text-anchor="middle" class="lbl">Input</text>
+  <text x="562" y="234" text-anchor="middle" class="sub">Keyboard (WASD / arrows)</text>
+  <text x="562" y="252" text-anchor="middle" class="sub">Optional gamepad; per-slot keys for couch MP</text>
+
+  <rect x="470" y="468" width="184" height="96" rx="16" fill="#fda4af" stroke="#be123c" stroke-width="2.8"/>
+  <text x="562" y="500" text-anchor="middle" class="lbl">Rendering and display</text>
+  <text x="562" y="522" text-anchor="middle" class="sub">Full screen or split viewports</text>
+  <text x="562" y="538" text-anchor="middle" class="sub">Monitor + speakers / headset audio</text>
+  <text x="562" y="554" text-anchor="middle" class="sub">GPU presents completed frames each tick</text>
+
+  <!-- Input to UI -->
+  <path class="a" d="M 654 226 C 700 226, 710 274, 748 274"/>
+
+  <!-- Dashed Unity region -->
+  <rect x="748" y="168" width="486" height="410" rx="22" fill="#ffffff" stroke="#64748b" stroke-width="2.5" stroke-dasharray="12 8" opacity="0.95"/>
+
+  <text x="770" y="196" class="sub">Software stack (Unity project)</text>
+
+  <rect x="768" y="224" width="198" height="82" rx="16" fill="#fda4af" stroke="#be123c" stroke-width="2.5"/>
+  <text x="867" y="256" text-anchor="middle" class="lbl">User interface</text>
+  <text x="867" y="276" text-anchor="middle" class="sub">Main menu, lobbies</text>
+  <text x="867" y="292" text-anchor="middle" class="sub">Race HUD, results</text>
+
+  <path class="a" d="M 966 265 L 1008 265"/>
+
+  <!-- Unity engine block -->
+  <rect x="1008" y="200" width="210" height="180" rx="18" fill="#fca5a5" stroke="#dc2626" stroke-width="3"/>
+  <text x="1113" y="238" text-anchor="middle" class="lbl">Unity Engine</text>
+  <text x="1113" y="258" text-anchor="middle" class="sub">Scenes, physics, scripts</text>
+
+  <!-- Inner game systems -->
+  <rect x="1024" y="276" width="178" height="92" rx="14" fill="#86efac" stroke="#15803d" stroke-width="2.5"/>
+  <text x="1113" y="304" text-anchor="middle" class="lbl">Gameplay and networking layer</text>
+  <text x="1113" y="324" text-anchor="middle" class="sub">Race logic, Photon PUN2</text>
+  <text x="1113" y="340" text-anchor="middle" class="sub">PlayFab login / coins</text>
+  <text x="1113" y="356" text-anchor="middle" class="sub">Menus and race modes</text>
+
+  <!-- Output from engine to display subsystem -->
+  <path class="a" d="M 1113 380 Q 820 448 564 514"/>
+  <text x="780" y="430" class="sub" font-style="italic">frame buffer / audio mix</text>
+
+  <!-- Sensory feedback to player (eyes/ears via hardware) -->
+  <path class="a" d="M 470 514 Q 260 514 260 395 Q 260 320 146 344"/>
+  <text x="280" y="560" class="sub" font-style="italic">player sees HUD and hears SFX/music</text>
+
+  <!-- Legend strip -->
+  <rect x="60" y="618" width="1160" height="62" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="80" y="644" class="sub">Forward path: physical input is read on the PC, passed into Unity UI and gameplay code, then the engine writes pixels and sound to the display devices.</text>
+  <text x="80" y="666" class="sub">External services: Photon (rooms) and PlayFab (accounts, virtual currency) are reached over the internet from scripts inside the Unity Engine block.</text>
+</svg>

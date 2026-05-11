@@ -11,9 +11,9 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9f3758f8f58fdef43803eb9be1df0608, type: 3}
   m_Name: PhotonServerSettings
-  m_EditorClassIdentifier: PhotonUnityNetworking::Photon.Pun.ServerSettings
+  m_EditorClassIdentifier: 
   AppSettings:
-    AppIdRealtime: 4773fd0b-b649-4226-a475-145c5d34d607
+    AppIdRealtime: 198a493f-97f1-4352-80e1-49ac1fd9ce37
     AppIdFusion: 
     AppIdChat: 
     AppIdVoice: 
@@ -39,13 +39,8 @@ MonoBehaviour:
   - DestroySpaceship
   - Fire
   - RespawnSpaceship
-  - RPC_ApplyFreeze
-  - RPC_ApplyInvisibility
-  - RPC_ApplySlowness
-  - RPC_ApplySpeedBoost
-  - RPC_HitObstacle
-  - RPC_Jump
-  - AnnounceWinner
+  - RPC_BroadcastResults
+  - RPC_ReportFinish
   DisableAutoOpenWizard: 1
-  ShowSettings: 0
+  ShowSettings: 1
   DevRegionSetOnce: 1

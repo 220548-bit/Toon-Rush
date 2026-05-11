@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <defs>
+    <marker id="arrowHead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#222"/>
+    </marker>
+  </defs>
+
+  <!-- White background -->
+  <rect width="1200" height="520" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="600" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700"
+        text-anchor="middle" fill="#111">RAD Model - Toon Rush</text>
+
+  <!-- Box template positions -->
+  <!-- Box 1 Planning -->
+  <rect x="40" y="90" rx="14" ry="14" width="260" height="320" fill="#fff" stroke="#c62828" stroke-width="3"/>
+  <rect x="40" y="90" rx="14" ry="14" width="120" height="28" fill="#ffcdd2"/>
+  <text x="55" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#111">Planning</text>
+
+  <!-- Box 2 User Design -->
+  <rect x="340" y="90" rx="14" ry="14" width="260" height="320" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+  <rect x="340" y="90" rx="14" ry="14" width="130" height="28" fill="#c8e6c9"/>
+  <text x="355" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#111">User Design</text>
+
+  <!-- Box 3 Development -->
+  <rect x="640" y="90" rx="14" ry="14" width="260" height="320" fill="#fff" stroke="#6a1b9a" stroke-width="3"/>
+  <rect x="640" y="90" rx="14" ry="14" width="130" height="28" fill="#e1bee7"/>
+  <text x="655" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#111">Development</text>
+
+  <!-- Box 4 Evaluation -->
+  <rect x="940" y="90" rx="14" ry="14" width="220" height="320" fill="#fff" stroke="#1565c0" stroke-width="3"/>
+  <rect x="940" y="90" rx="14" ry="14" width="120" height="28" fill="#bbdefb"/>
+  <text x="955" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#111">Evaluation</text>
+
+  <!-- Arrows -->
+  <!-- Planning -> User Design -->
+  <line x1="300" y1="250" x2="330" y2="250" stroke="#222" stroke-width="2.5" marker-end="url(#arrowHead)"/>
+  <text x="285" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#111" text-anchor="middle">Refine</text>
+
+  <!-- User Design -> Development -->
+  <line x1="600" y1="250" x2="630" y2="250" stroke="#222" stroke-width="2.5" marker-end="url(#arrowHead)"/>
+  <text x="615" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#111" text-anchor="middle">Prototype</text>
+
+  <!-- Development -> Evaluation -->
+  <line x1="900" y1="250" x2="930" y2="250" stroke="#222" stroke-width="2.5" marker-end="url(#arrowHead)"/>
+  <text x="914" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#111" text-anchor="middle">Test</text>
+
+  <!-- Bullet text helpers -->
+  <text x="56" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#222">
+    <tspan x="56" dy="0">" Game vision &amp; mechanics scope</tspan>
+    <tspan x="56" dy="22">" Unity URP + project structure</tspan>
+    <tspan x="56" dy="22">" Photon PUN2 + PlayFab overview</tspan>
+    <tspan x="56" dy="22">" Core architecture planning</tspan>
+    <tspan x="56" dy="22">  (GameManager, coordinator, scenes)</tspan>
+    <tspan x="56" dy="22">" EventBus &amp; data-driven setup</tspan>
+    <tspan x="56" dy="22">  (catalogs, loot tables, maps)</tspan>
+    <tspan x="56" dy="22">" Risk/time plan &amp; milestones</tspan>
+  </text>
+
+  <text x="356" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#222">
+    <tspan x="356" dy="0">" Main menu flows &amp; navigation</tspan>
+    <tspan x="356" dy="22">" Local lobby + couch join UX</tspan>
+    <tspan x="356" dy="22">" Online room browser UX</tspan>
+    <tspan x="356" dy="22">" HUD: timer, progress, status</tspan>
+    <tspan x="356" dy="22">" Results + rematch flow</tspan>
+    <tspan x="356" dy="22">" Split-screen layout plan</tspan>
+    <tspan x="356" dy="22">" Control schemes + rebinding UI</tspan>
+  </text>
+
+  <text x="656" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#222">
+    <tspan x="656" dy="0">" Player controller + modifiers</tspan>
+    <tspan x="656" dy="22">" Race loop + checkpoints + finish</tspan>
+    <tspan x="656" dy="22">" Boost / jump / slow / teleport</tspan>
+    <tspan x="656" dy="22">" Loot rolls + tactical effects</tspan>
+    <tspan x="656" dy="22">" Local split-screen spawning</tspan>
+    <tspan x="656" dy="22">" Photon sessions + lobby + loads</tspan>
+    <tspan x="656" dy="22">" PlayFab auth / currency linkage</tspan>
+    <tspan x="656" dy="22">" Polish: audio/VFX tuning</tspan>
+  </text>
+
+  <text x="956" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#222">
+    <tspan x="956" dy="0">" Repeated playtests (25 players)</tspan>
+    <tspan x="956" dy="22">" Bug fixes &amp; stability checks</tspan>
+    <tspan x="956" dy="22">" Balance: speed, loot, payouts</tspan>
+    <tspan x="956" dy="22">" UX clarity improvements</tspan>
+    <tspan x="956" dy="22">" Performance checks on target PC</tspan>
+    <tspan x="956" dy="22">" Documentation &amp; deliverables</tspan>
+    <tspan x="956" dy="22">" Next-cycle improvements list</tspan>
+  </text>
+
+  <!-- Footnote -->
+  <text x="600" y="490" font-family="Segoe UI, Arial, sans-serif" font-size="12"
+        text-anchor="middle" fill="#444">RAD cycles are repeated: Evaluation feeds back into Planning / User Design to refine scope and prototypes.</text>
+</svg>
